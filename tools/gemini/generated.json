@@ -1,6 +1,6 @@
 {
   "command": "gemini",
-  "version": "0.45.0",
+  "version": "0.72.0",
   "format": "yargs",
   "root": {
     "name": "gemini",
@@ -147,6 +147,12 @@
           "--list-extensions"
         ],
         "description": "List all available extensions and exit."
+      },
+      {
+        "names": [
+          "--list-models"
+        ],
+        "description": "List available Gemini models and exit."
       },
       {
         "names": [
@@ -1118,6 +1124,33 @@
             "subcommands": []
           }
         ]
+      },
+      {
+        "name": "models",
+        "description": "Manage or list Gemini models.",
+        "flags": [
+          {
+            "names": [
+              "-d",
+              "--debug"
+            ],
+            "description": "Run in debug mode (open debug console with F12)"
+          },
+          {
+            "names": [
+              "-o",
+              "--output-format"
+            ],
+            "arg": "choice",
+            "optional": true,
+            "description": "The format of the CLI output.",
+            "choices": [
+              "text",
+              "json"
+            ]
+          }
+        ],
+        "subcommands": []
       }
     ],
     "positionals": [
